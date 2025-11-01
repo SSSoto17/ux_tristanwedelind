@@ -1,0 +1,44 @@
+[
+  {
+    "title": "Advanced PHP",
+    "subtitle": "From Zero to Hero",
+    "published": "2023",
+    "src": "book_php.png",
+    "blurb": "\"Advanced PHP: From Zero to Hero\" is a groundbreaking book that unlocks the full potential of PHP programming. With meticulous detail, Lind guides readers through advanced concepts, empowering them to master complex topics such as object-oriented programming, database integration, and secure web application development. This comprehensive guide is a must-have for aspiring PHP developers seeking to elevate their skills to heroic heights."
+  },
+  {
+    "title": "CSS for Developers",
+    "subtitle": "A Visual Journey",
+    "published": "2022",
+    "src": "book_css.png",
+    "blurb": "This work offers an immersive exploration of CSS that transcends mere syntax. Through vivid illustrations and practical examples, Lind demystifies the intricacies of CSS, equipping developers with the tools to craft stunning, responsive designs. This visual masterpiece is an indispensable companion for developers seeking to elevate their CSS skills and create visually captivating websites."
+  },
+  {
+    "title": "Advanced JavaScript",
+    "subtitle": "Frameworkless",
+    "published": "2021",
+    "src": "book_js.png",
+    "blurb": "In \"Advanced JavaScript: Frameworkless,\" Tristan Wede Lind revolutionizes the approach to JavaScript development. Breaking free from the confines of frameworks, Lind delves into the core principles and advanced techniques that empower developers to create robust, scalable, and framework-independent JavaScript applications. This essential guide unveils the true potential of JavaScript, transforming developers into true masters of the language."
+  },
+  {
+    "title": "Basic Programming",
+    "subtitle": "Algorithms and Beyond",
+    "published": "2017",
+    "src": "book_programming.png",
+    "blurb": "A definitive guide that demystifies the fundamentals of programming. With clarity and precision, Lind introduces readers to essential concepts such as variables, loops, and conditionals, while also delving into the world of algorithms. This comprehensive resource equips aspiring programmers with the foundational knowledge needed to embark on a successful coding journey."
+  },
+  {
+    "title": "Basic JavaScript",
+    "subtitle": "Tweaking the Web",
+    "published": "2017",
+    "src": "book_js_basic.png",
+    "blurb": "\"Basic JavaScript\" is a transformative book that demystifies the building blocks of JavaScript. With practical examples and step-by-step instructions, Lind empowers readers to enhance websites with interactive elements and dynamic functionalities. This essential guide unlocks the power of JavaScript, enabling readers to tweak the web and create engaging user experiences."
+  },
+  {
+    "title": "Front-End Web Development",
+    "subtitle": "A Nice Introduction",
+    "published": "2016",
+    "src": "book_front_end.png",
+    "blurb": "Tristan Wede Lind crafts a captivating journey into the world of front-end development. Lind artfully introduces readers to HTML, CSS, and JavaScript, unraveling the secrets of creating visually stunning and interactive websites. With its approachable style and comprehensive coverage, this book is the perfect starting point for aspiring front-end developers."
+  }
+]

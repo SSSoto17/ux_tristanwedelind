@@ -1,0 +1,73 @@
+:root {
+  /* COLOR */
+  --clr-primary: #540b0e;
+  --clr-secondary: #335c67;
+  --clr-tertiary: #fff3b0;
+  --clr-accent: #9e2a2b;
+  --clr-neutral-light: #fdfdf9;
+  --clr-neutral-dark: rgb(41, 40, 39);
+
+  --clr-txt-main: var(--clr-neutral-dark);
+  --clr-bg-main: var(--clr-neutral-light);
+  --clr-bg-header: var(--clr-secondary);
+  --clr-border: var(--clr-neutral-dark);
+
+  /* TEXT */
+  --txt-font-display: ui-monospace, "Cascadia Code", "Source Code Pro", Menlo,
+    Consolas, "DejaVu Sans Mono", monospace;
+  --txt-font-copy: Avenir, Montserrat, Corbel, "URW Gothic", source-sans-pro,
+    sans-serif;
+
+  /* @link https://utopia.fyi/type/calculator?c=320,16,1.2,1200,18,1.25,5,2,&s=0.75|0.5|0.25,1.5|2|3|4|6,s-l&g=s,l,xl,12 */
+  --txt-size--2: clamp(0.6944rem, 0.6852rem + 0.0465vw, 0.72rem);
+  --txt-size--1: clamp(0.8333rem, 0.8091rem + 0.1212vw, 0.9rem);
+  --txt-size-0: clamp(1rem, 0.9545rem + 0.2273vw, 1.125rem);
+  --txt-size-1: clamp(1.2rem, 1.125rem + 0.375vw, 1.4063rem);
+  --txt-size-2: clamp(1.44rem, 1.3244rem + 0.5778vw, 1.7578rem);
+  --txt-size-3: clamp(1.728rem, 1.5574rem + 0.8532vw, 2.1973rem);
+  --txt-size-4: clamp(2.0736rem, 1.8289rem + 1.2236vw, 2.7466rem);
+  --txt-size-5: clamp(2.4883rem, 2.1447rem + 1.718vw, 3.4332rem);
+
+  /* SPACING */
+  --spc-margin: minmax(1rem, 1fr);
+  --spc-content: minmax(0, 1200px);
+  --spc-3xs: 0.15rem;
+  --spc-2xs: 0.25rem;
+  --spc-xs: 0.5rem;
+  --spc-sm: 1rem;
+  --spc-md: 1.25rem;
+  --spc-lg: 1.5rem;
+}
+
+[data-theme="header"] {
+  --clr-txt-main: var(--clr-tertiary);
+  --clr-bg-main: var(--clr-primary);
+}
+
+[data-theme="footer"] {
+  .highlight {
+    --clr-txt-main: var(--clr-tertiary);
+    color: var(--clr-txt-main);
+  }
+  --clr-txt-main: var(--clr-neutral-light);
+  --clr-bg-main: var(--clr-primary);
+}
+
+[data-theme="nav"] {
+  --clr-txt-main: var(--clr-neutral-light);
+  --clr-bg-main: var(--clr-secondary);
+}
+
+[data-theme="highlight"] {
+  --clr-bg-main: var(--clr-tertiary);
+
+  .pill {
+    --clr-txt-main: var(--clr-tertiary);
+    --clr-bg-main: var(--clr-accent);
+  }
+}
+
+[data-theme="button"] {
+  --clr-txt-main: var(--clr-neutral-light);
+  --clr-bg-main: var(--clr-accent);
+}

@@ -1,0 +1,94 @@
+[
+  {
+    "date": "2023, December 6-8",
+    "title": "WebTech Summit",
+    "role": "Keynote Speaker",
+    "city": "San Francisco, CA",
+    "location": "Moscone Center"
+  },
+  {
+    "date": "2023, December 12",
+    "title": "Workshop \"Responsive Design Strategies for Modern Websites\"",
+    "city": "Copenhagen, Denmark",
+    "location": "TBD"
+  },
+  {
+    "date": "2024, January 15-17",
+    "title": "Developer's Paradise Conference",
+    "role": "Panelist",
+    "city": "Miami, FL",
+    "location": "Miami Convention Center"
+  },
+  {
+    "date": "2024, January 22-23",
+    "title": "CodeCraft Workshop",
+    "role": "Guest Instructor",
+    "city": "New York City, NY",
+    "location": "TBD"
+  },
+  {
+    "date": "2024, February 5-6",
+    "title": "Design & Develop Summit",
+    "role": "Featured Speaker",
+    "city": "Austin, TX",
+    "location": "Austin Convention Center"
+  },
+  {
+    "date": "2024, February 15",
+    "title": "Workshop \"Advanced JavaScript Techniques\"",
+    "city": "Copenhagen, Denmark",
+    "location": "TBD"
+  },
+  {
+    "date": "2024, March 10-12",
+    "title": "WebMasters Expo",
+    "role": "Keynote Speaker",
+    "city": "Las Vegas, NV",
+    "location": "Las Vegas Convention Center"
+  },
+  {
+    "date": "2024, March 18",
+    "title": "Workshop \"Mastering CSS Grid Layouts\"",
+    "city": "Copenhagen, Denmark",
+    "location": "TBD"
+  },
+  {
+    "date": "2024, April 5",
+    "title": "Workshop \"Optimizing Performance in Web Applications\"",
+    "city": "Copenhagen, Denmark",
+    "location": "TBD"
+  },
+  {
+    "date": "2024, April 19-20",
+    "title": "Frontend Focus Conference",
+    "role": "Panel Moderator",
+    "city": "Seattle, WA",
+    "location": "Washington State Convention Center"
+  },
+  {
+    "date": "2024, May 8-9",
+    "title": "Developer's Summit",
+    "role": "Featured Speaker",
+    "city": "Chicago, IL",
+    "location": "McCormick Place"
+  },
+  {
+    "date": "2024, May 15-16",
+    "title": "WebTech Summit",
+    "role": "Keynote Speaker",
+    "city": "Boston, MA",
+    "location": "Hynes Convention Center"
+  },
+  {
+    "date": "2024, June 6",
+    "title": "Workshop \"Building Progressive Web Apps\"",
+    "city": "Copenhagen, Denmark",
+    "location": "Den Sorte Diamant"
+  },
+  {
+    "date": "2024, June 20",
+    "title": "Workshop \"Mastering React: Best Practices and Advanced Techniques\"",
+    "city": "Aarhus, Denmark",
+    "location": "TBD"
+  }
+]

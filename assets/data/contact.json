@@ -1,0 +1,18 @@
+[
+  {
+    "title": "Booking",
+    "name": "Elly Houthuijzen",
+    "role": "Agent",
+    "email": "elly@houthuijzen.com",
+    "phone": "(+31) 06-42821232",
+    "src": "elly.png"
+  },
+  {
+    "title": "Publishing",
+    "name": "Victoria Marsh",
+    "role": "Editor",
+    "email": "victoriamarsh@keapublishing.com",
+    "phone": "(+44) 079 7502 0028",
+    "src": "victoria.png"
+  }
+]

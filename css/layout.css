@@ -1,0 +1,21 @@
+body {
+  display: grid;
+  grid-template-columns: var(--spc-margin) var(--spc-content) var(--spc-margin);
+  grid-template-rows: auto auto 1fr auto;
+  min-height: 100svh;
+
+  > header,
+  > nav,
+  > main,
+  > footer,
+  .full-bleed {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: subgrid;
+    align-content: start;
+
+    > *:not(.full-bleed) {
+      grid-column: 2;
+    }
+  }
+}
